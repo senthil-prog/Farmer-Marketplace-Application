@@ -184,3 +184,48 @@ body {
 .continue-shopping:hover {
     background: #245c35;
 }
+/* Checkout Form Styling */
+
+.checkout-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 650px;
+}
+
+.checkout-form label {
+    font-weight: 600;
+    color: #333;
+    margin-top: 8px;
+}
+
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.checkout-form textarea {
+    resize: vertical;
+}
+
+.checkout-form button {
+    align-self: flex-start;
+    background: #287a3e;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+.checkout-form button:hover {
+    background: #1d5e30;
+}
