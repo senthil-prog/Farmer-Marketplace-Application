@@ -75,7 +75,14 @@ function escapeHTML(value) {
 }
 
 function proceedToCheckout() {
-    alert("Checkout simulation will be implemented in the next module.");
+    const cart = getCart();
+
+    if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
+    }
+
+    window.location.href = "../orders/checkout.html";
 }
 
 displayCart();

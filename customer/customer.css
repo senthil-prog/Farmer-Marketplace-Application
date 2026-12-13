@@ -168,3 +168,19 @@ body {
 #cartItems button:hover {
     background: #1d5e30;
 }
+
+.continue-shopping {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 20px;
+    background: #356b35;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.continue-shopping:hover {
+    background: #245c35;
+}
